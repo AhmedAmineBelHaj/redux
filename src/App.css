@@ -1,0 +1,146 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f8f9fc;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.App {
+  text-align: center;
+  max-width: 600px;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1{
+  color: #8e44ad !important;
+  font-weight: 700 !important;
+  font-size: 35px !important;
+  margin-bottom: 30px !important;
+}
+
+input[type="text"] {
+  width: calc(100% - 130px);
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 20px ;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #9b59b6;
+  box-shadow: 0 0 6px rgba(155, 89, 182, 0.5);
+}
+
+
+button {
+  padding: 12px 20px !important;
+  margin: 8px 5px !important;
+  border: none !important;
+  border-radius: 10px !important;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600 !important;
+  color: #ffffff;
+  background-color: #9b59b6 ;
+  width: 120px;
+}
+
+button:hover {
+  background-color: #8e44ad;
+  color: #ffffff !important;
+}
+
+button:focus {
+  outline: none;
+}
+
+button.btn-secondary {
+  background-color: #e4e1f9;
+  color: #6b4f92 ;
+}
+
+button.btn-secondary:hover {
+  background-color: #d5c8f3;
+}
+
+
+.App div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  background-color: #faf9fd;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+}
+
+.App div:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.App div h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+button:nth-child(2),
+button:nth-child(3),
+button:nth-child(4) {
+  background-color: #e4e1f9;
+  color: #6b4f92;
+}
+
+button:nth-child(2):hover,
+button:nth-child(3):hover,
+button:nth-child(4):hover {
+  background-color: #d5c8f3;
+}
+
+
+.modal-content {
+  border-radius: 20px;
+  background-color: #fdf9ff;
+}
+
+.modal-header {
+  border-bottom: 1px solid #ddd;
+  background-color: #f7f3fa;
+}
+
+.modal-body input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.modal-body input:focus {
+  border-color: #9b59b6;
+  box-shadow: 0 0 6px rgba(155, 89, 182, 0.5);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal-footer button {
+  width: 120px;
+  border-radius: 25px;
+}
